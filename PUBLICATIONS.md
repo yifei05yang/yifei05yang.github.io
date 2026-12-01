@@ -35,6 +35,8 @@ The five website BibTeX entries and downloadable `.bib` files reproduce the owne
 
 ## mobilewam
 
+- Acceptance: AAAI 2027, confirmed by the owner on 2026-12-01. Website venue and News updated; the owner-supplied preprint BibTeX is preserved until an official proceedings citation is available.
+
 - Citation source (Google Scholar): https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BIMMsDwAAAAJ&citation_for_view=BIMMsDwAAAAJ:d1gkVwhDpl0C
 - BibTeX: verbatim entry from the owner-supplied `Bibtex(2).txt` (line endings normalized).
 - Authors: Zehua Fan, Junjie He, Wenxuan Song, Xi Wang, Wenqi Lyu, Linge Zhao, Fuhao Li, Zihan You, Yifei Yang, Kaiming Xu, Qi Jiang, Yue Jiang, Haoang Li, Cheng Chi, Feng Gao, Bailin Li, Yan Wang
